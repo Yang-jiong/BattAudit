@@ -1,0 +1,13 @@
+column,n,n_missing,n_unique,is_constant
+vehicle_id,16,0,16,False
+label,16,0,2,False
+brand,16,0,3,False
+mileage_km,16,0,16,False
+segment_index,16,0,16,False
+pack_voltage_mean,16,0,16,False
+pack_voltage_range,16,0,16,False
+current_std,16,0,16,False
+temp_mean,16,0,16,False
+cell_count,16,0,1,True
+timestamp_step_s,16,0,1,True
+raw_voltage_path,16,0,16,False

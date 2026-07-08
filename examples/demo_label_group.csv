@@ -1,0 +1,2 @@
+n_groups,n_labels,mean_group_label_purity,max_group_label_purity,normalized_mutual_info
+16.0,2.0,1.0,1.0,0.3963756191226186

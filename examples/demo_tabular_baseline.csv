@@ -1,0 +1,3 @@
+n,accuracy,precision_macro,recall_macro,macro_f1,present_macro_f1,present_labels,task,model,split,seed,test_size,n_features,n_train,n_test,group_col
+4.0,1.0,1.0,1.0,1.0,1.0,"0,1",classification,rf,group,1.0,0.25,8.0,12.0,4.0,vehicle_id
+4.0,1.0,1.0,1.0,1.0,1.0,"0,1",classification,rf,group,2.0,0.25,8.0,12.0,4.0,vehicle_id

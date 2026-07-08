@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "BattAudit: Benchmark Attribution for Group-Structured Time-Series Learning"
+message: "If you use BattAudit or the accompanying audit protocol, please cite this software and the associated manuscript when available."
+type: software
+authors:
+  - family-names: "Yang"
+    given-names: "Jiong"
+version: "0.1.0"
+date-released: "2026-07-08"
+repository-code: "https://github.com/Yang-jiong/BattAudit"
+abstract: >
+  BattAudit is a lightweight toolkit for auditing shortcut and confounding
+  risks in group-structured time-series benchmarks. It implements metadata and
+  coarse-statistical controls, group-aware splits, weak-label aggregation,
+  representation probes, grouped bootstrap gain uncertainty, control semantics,
+  and gain-over-control reporting.

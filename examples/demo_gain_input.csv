@@ -1,0 +1,3 @@
+dataset,split,method,model_auroc,shortcut_auroc
+demo_vehicle,group,sequence_model,0.86,0.79
+demo_vehicle,group,metadata_control,0.79,0.79

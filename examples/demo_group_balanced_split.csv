@@ -1,0 +1,17 @@
+vehicle_id,split,splitter
+veh_001,train,group_balanced_search
+veh_002,test,group_balanced_search
+veh_003,train,group_balanced_search
+veh_004,train,group_balanced_search
+veh_005,train,group_balanced_search
+veh_006,train,group_balanced_search
+veh_007,train,group_balanced_search
+veh_008,test,group_balanced_search
+veh_009,train,group_balanced_search
+veh_010,test,group_balanced_search
+veh_011,test,group_balanced_search
+veh_012,train,group_balanced_search
+veh_013,train,group_balanced_search
+veh_014,train,group_balanced_search
+veh_015,train,group_balanced_search
+veh_016,train,group_balanced_search
